@@ -1,42 +1,62 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>गोपनीयता नीति - Light timer alarm</title>
-<style>
-body { font: 16px/1.7 system-ui, sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; color: #333; }
-h1, a { color: #0055cc; }
-select { font: inherit; padding: 10px 16px; border: 2px solid #007aff; border-radius: 10px; }
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>गोपनीयता नीति — प्रकाश टाइमर और अलार्म</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; line-height: 1.7; color: #333; }
+        h1 { color: #007AFF; }
+        h2 { color: #333; margin-top: 24px; }
+        a { color: #007AFF; }
+        .lang-switcher { margin: 20px 0; }
+        select.lang-select { padding: 12px 20px; border-radius: 10px; border: 2px solid #007AFF; background: white; font-size: 16px; color: #333; cursor: pointer; }
+        select.lang-select:focus { outline: none; border-color: #0055cc; box-shadow: 0 0 0 3px rgba(0,122,255,0.2); }
+        .version { color: #888; font-size: 14px; }
+    </style>
 </head>
 <body>
 <div class="lang-switcher">
-<select aria-label="भाषा" onchange="location.href=this.value">
-    <option value="privacy_ru.html">Русский</option>
-    <option value="privacy_en.html">English</option>
-    <option value="privacy_zh.html">中文</option>
-    <option value="privacy_es.html">Español</option>
-    <option value="privacy_de.html">Deutsch</option>
-    <option value="privacy_fr.html">Français</option>
-    <option value="privacy_hi.html" selected>हिन्दी</option>
-    <option value="privacy_pt.html">Português (Brasil)</option>
-</select>
+    <select class="lang-select" onchange="if(this.value) location.href=this.value">
+        <option value="">🌐 Выберите язык / Select language</option>
+        <option value="privacy_ru.html">🇷🇺 Русский</option>
+        <option value="privacy_en.html">🇬🇧 English</option>
+        <option value="privacy_zh.html">🇨🇳 中文</option>
+        <option value="privacy_es.html">🇪🇸 Español</option>
+        <option value="privacy_de.html">🇩🇪 Deutsch</option>
+        <option value="privacy_fr.html">🇫🇷 Français</option>
+        <option value="privacy_hi.html" selected>🇮🇳 हिन्दी</option>
+        <option value="privacy_pt.html">🇧🇷 Português (Brasil)</option>
+    </select>
 </div>
-<main>
-<h1>गोपनीयता नीति - Light timer alarm</h1>
-<h2>आपके डिवाइस पर डेटा</h2>
-<p>Light timer alarm आपके टाइमर, अलार्म और सेटिंग्स आपके डिवाइस पर सहेजता है। ऐप यह डेटा डेवलपर को नहीं भेजता।</p>
-<h2>नीति की स्वीकृति और विज्ञापन</h2>
-<p>पहली बार खोलने पर ऐप आपसे इस नीति को स्वीकार करने के लिए कहता है। आपकी स्वीकृति डिवाइस पर दर्ज होती है। अगर आप मना करते हैं, तो ऐप बंद हो जाता है।</p>
-<p>ऐप आपकी स्वीकृति के बाद ही Yandex Mobile Ads शुरू करता है। इस नीति को स्वीकार करने का मतलब वैयक्तिकृत विज्ञापनों के लिए सहमति देना नहीं है।</p>
-<p>विज्ञापन दिखाने और उनका असर मापने के लिए Yandex आपके डिवाइस की जानकारी, विज्ञापन आईडी और विज्ञापनों के साथ आपकी गतिविधि से जुड़े डेटा को प्रोसेस कर सकता है। <a href="https://yandex.com/legal/confidential/">Yandex की गोपनीयता नीति</a> देखें।</p>
-<h2>डेटा मिटाना</h2>
-<p>Android की सेटिंग्स में ऐप का डेटा मिटाने पर आपके टाइमर, अलार्म, सेटिंग्स और आपकी स्वीकृति का रिकॉर्ड मिट जाते हैं। अगली बार ऐप खोलने पर आपसे फिर से नीति स्वीकार करने के लिए कहा जाएगा। इससे Yandex को पहले भेजा गया डेटा नहीं मिटता।</p>
-<h2>संपर्क</h2>
-<p>डेवलपर: LUKONICHEV DMITRII IGOREVICH<br>
-<a href="mailto:silder160590@gmail.com">silder160590@gmail.com</a></p>
-</main>
-<p><a href="index.html">भाषा चयन पर वापस जाएँ</a></p>
+
+<h1>गोपनीयता नीति</h1>
+<p class="version">संस्करण: 1.0.0 | अंतिम अपडेट: 14 सितंबर 2026</p>
+<p><strong>डेवलपर:</strong> Dmitrii Igorevich Lukonichev</p>
+
+<p>यह गोपनीयता नीति बताती है कि Dmitrii Igorevich Lukonichev (इसके बाद “डेवलपर”) द्वारा विकसित “प्रकाश टाइमर और अलार्म” ऐप (इसके बाद “ऐप”) उपयोगकर्ताओं से संबंधित जानकारी को कैसे संसाधित करता है।</p>
+
+<h2>1. जानकारी का संग्रह और उपयोग</h2>
+<p>ऐप स्वयं उपयोगकर्ता द्वारा बनाए गए टाइमर, अलार्म या सेटिंग्स डेवलपर को नहीं भेजता है। टाइमर, अलार्म और सेटिंग्स डिवाइस पर स्थानीय रूप से संग्रहीत होते हैं।</p>
+
+<h2>2. विज्ञापन</h2>
+<p>निःशुल्क संस्करण को बनाए रखने के लिए ऐप Yandex Mobile Ads विज्ञापन SDK का उपयोग कर सकता है। ऐप इस नीति को स्वीकार किए जाने के बाद ही SDK शुरू करता है। वैयक्तिकृत विज्ञापन और SDK द्वारा स्थान ट्रैकिंग बंद हैं।</p>
+<p>विज्ञापन SDK डिवाइस के बारे में तकनीकी जानकारी तथा विज्ञापन दिखाने और उनकी प्रभावशीलता मापने के लिए आवश्यक डेटा संसाधित कर सकता है। डिवाइस की सेटिंग्स के आधार पर विज्ञापन पहचानकर्ता, डिवाइस की विशेषताओं, विज्ञापनों के साथ इंटरैक्शन और अन्य तकनीकी मापदंडों से संबंधित जानकारी संसाधित की जा सकती है।</p>
+<p>डेटा विज्ञापन सेवा प्रदाता द्वारा उसकी गोपनीयता नीति के अनुसार संसाधित किया जाता है।</p>
+<p>Yandex की गोपनीयता नीति: <a href="https://yandex.com/legal/confidential/">yandex.com/legal/confidential/</a></p>
+<p>Yandex Mobile Ads, GDPR की आवश्यकताओं का समर्थन करता है; यूरोपीय आर्थिक क्षेत्र और स्विट्ज़रलैंड के उपयोगकर्ताओं के लिए SDK द्वारा संबंधित डेटा के प्रसंस्करण में उपयोगकर्ता से प्राप्त सहमति को ध्यान में रखा जाना चाहिए।</p>
+
+<h2>3. उपयोगकर्ता के अधिकार</h2>
+<p>आप किसी भी समय अपने ऑपरेटिंग सिस्टम की मानक प्रक्रिया से ऐप अनइंस्टॉल कर सकते हैं। अनइंस्टॉल करने पर आपके टाइमर, अलार्म और सेटिंग्स सहित ऐप का स्थानीय डेटा डिवाइस से हटा दिया जाता है। विज्ञापन SDK द्वारा भेजा गया संभावित डेटा संबंधित प्रदाताओं की गोपनीयता नीतियों के अनुसार संसाधित किया जाता है और ऐप को अनइंस्टॉल करके उसे हटाया नहीं जा सकता।</p>
+<p>आप किसी भी समय अपने डिवाइस की सेटिंग्स से ऐप का डेटा साफ़ भी कर सकते हैं। इसके अलावा, जहाँ आपका डिवाइस और ऑपरेटिंग सिस्टम अनुमति देते हैं, आप विज्ञापन पहचानकर्ता तक पहुँच सीमित कर सकते हैं।</p>
+
+<h2>4. नीति में बदलाव</h2>
+<p>हम समय-समय पर इस नीति को अपडेट कर सकते हैं। हम आपको समय-समय पर इस पृष्ठ को देखने की सलाह देते हैं।</p>
+
+<h2>5. संपर्क</h2>
+<p>डेवलपर: Dmitrii Igorevich Lukonichev<br>
+यदि आपके कोई प्रश्न हैं, तो हमसे संपर्क करें: <a href="mailto:silder160590@gmail.com">silder160590@gmail.com</a></p>
+
+<p><a href="index.html">← भाषा चयन पर वापस जाएँ</a></p>
 </body>
 </html>

@@ -1,42 +1,62 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Politique de confidentialité - Light timer alarm</title>
-<style>
-body { font: 16px/1.7 system-ui, sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; color: #333; }
-h1, a { color: #0055cc; }
-select { font: inherit; padding: 10px 16px; border: 2px solid #007aff; border-radius: 10px; }
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politique de confidentialité — Minuteur lumineux et réveil</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; line-height: 1.7; color: #333; }
+        h1 { color: #007AFF; }
+        h2 { color: #333; margin-top: 24px; }
+        a { color: #007AFF; }
+        .lang-switcher { margin: 20px 0; }
+        select.lang-select { padding: 12px 20px; border-radius: 10px; border: 2px solid #007AFF; background: white; font-size: 16px; color: #333; cursor: pointer; }
+        select.lang-select:focus { outline: none; border-color: #0055cc; box-shadow: 0 0 0 3px rgba(0,122,255,0.2); }
+        .version { color: #888; font-size: 14px; }
+    </style>
 </head>
 <body>
 <div class="lang-switcher">
-<select aria-label="Langue" onchange="location.href=this.value">
-    <option value="privacy_ru.html">Русский</option>
-    <option value="privacy_en.html">English</option>
-    <option value="privacy_zh.html">中文</option>
-    <option value="privacy_es.html">Español</option>
-    <option value="privacy_de.html">Deutsch</option>
-    <option value="privacy_fr.html" selected>Français</option>
-    <option value="privacy_hi.html">हिन्दी</option>
-    <option value="privacy_pt.html">Português (Brasil)</option>
-</select>
+    <select class="lang-select" onchange="if(this.value) location.href=this.value">
+        <option value="">🌐 Выберите язык / Select language</option>
+        <option value="privacy_ru.html">🇷🇺 Русский</option>
+        <option value="privacy_en.html">🇬🇧 English</option>
+        <option value="privacy_zh.html">🇨🇳 中文</option>
+        <option value="privacy_es.html">🇪🇸 Español</option>
+        <option value="privacy_de.html">🇩🇪 Deutsch</option>
+        <option value="privacy_fr.html" selected>🇫🇷 Français</option>
+        <option value="privacy_hi.html">🇮🇳 हिन्दी</option>
+        <option value="privacy_pt.html">🇧🇷 Português (Brasil)</option>
+    </select>
 </div>
-<main>
-<h1>Politique de confidentialité - Light timer alarm</h1>
-<h2>Données sur votre appareil</h2>
-<p>Light timer alarm enregistre vos minuteurs, alarmes et paramètres sur votre appareil et ne transmet pas ces données au développeur.</p>
-<h2>Acceptation et publicité</h2>
-<p>Au premier lancement, l’application vous demande d’accepter cette politique et enregistre votre acceptation sur l’appareil. Si vous refusez, l’application se ferme.</p>
-<p>L’application initialise Yandex Mobile Ads uniquement après votre acceptation. Accepter cette politique ne vaut pas consentement à la publicité personnalisée.</p>
-<p>Pour afficher des annonces et mesurer leur efficacité, Yandex peut traiter des informations sur votre appareil, votre identifiant publicitaire et vos interactions avec les annonces. Consultez la <a href="https://yandex.com/legal/confidential/">politique de confidentialité de Yandex</a>.</p>
-<h2>Effacement des données</h2>
-<p>Effacer les données de l’application dans les paramètres Android supprime vos minuteurs, alarmes et paramètres ainsi que l’enregistrement de votre acceptation. Au prochain lancement, l’application vous demandera à nouveau d’accepter cette politique. Les données déjà transmises à Yandex ne sont pas supprimées.</p>
-<h2>Contact</h2>
-<p>Développeur : LUKONICHEV DMITRII IGOREVICH<br>
-<a href="mailto:silder160590@gmail.com">silder160590@gmail.com</a></p>
-</main>
-<p><a href="index.html">Retour à la sélection de la langue</a></p>
+
+<h1>Politique de confidentialité</h1>
+<p class="version">Version : 1.0.0 | Dernière mise à jour : 14 septembre 2026</p>
+<p><strong>Développeur :</strong> Dmitrii Igorevich Lukonichev</p>
+
+<p>La présente Politique de confidentialité décrit la manière dont l’application « Minuteur lumineux et réveil » (ci-après l’« Application »), développée par Dmitrii Igorevich Lukonichev (ci-après le « Développeur »), traite les informations concernant les utilisateurs.</p>
+
+<h2>1. Collecte et utilisation des informations</h2>
+<p>L’Application elle-même ne transmet pas au Développeur les minuteurs, alarmes ou paramètres créés par l’utilisateur. Les minuteurs, les alarmes et les paramètres sont stockés localement sur l’appareil.</p>
+
+<h2>2. Publicité</h2>
+<p>Pour soutenir la version gratuite, l’Application peut utiliser le SDK publicitaire Yandex Mobile Ads. L’Application initialise le SDK uniquement après l’acceptation de la présente Politique. La publicité personnalisée et le suivi de localisation par le SDK sont désactivés.</p>
+<p>Le SDK publicitaire peut traiter des informations techniques sur l’appareil et des données nécessaires à l’affichage des publicités et à la mesure de leur efficacité. Selon les paramètres de l’appareil, des informations relatives à l’identifiant publicitaire, aux caractéristiques de l’appareil, aux interactions avec les publicités et à d’autres paramètres techniques peuvent être traitées.</p>
+<p>Les données sont traitées par le fournisseur du service publicitaire conformément à sa politique de confidentialité.</p>
+<p>Politique de confidentialité de Yandex : <a href="https://yandex.com/legal/confidential/">yandex.com/legal/confidential/</a></p>
+<p>Yandex Mobile Ads prend en charge les exigences du RGPD (GDPR) ; pour les utilisateurs de l’Espace économique européen et de la Suisse, le traitement des données concernées par le SDK doit tenir compte du consentement recueilli auprès de l’utilisateur.</p>
+
+<h2>3. Droits de l’utilisateur</h2>
+<p>Vous pouvez désinstaller l’Application à tout moment en suivant la procédure habituelle de votre système d’exploitation. La désinstallation supprime de l’appareil les données locales de l’Application, notamment vos minuteurs, alarmes et paramètres. Les données qui ont pu être transmises par les SDK publicitaires sont traitées conformément aux politiques de confidentialité des fournisseurs respectifs et ne peuvent pas être supprimées par la désinstallation de l’Application.</p>
+<p>Vous pouvez également effacer les données de l’Application à tout moment dans les paramètres de votre appareil. Séparément, vous pouvez limiter l’accès à l’identifiant publicitaire lorsque votre appareil et votre système d’exploitation le permettent.</p>
+
+<h2>4. Modifications de la politique</h2>
+<p>Nous pouvons mettre à jour la présente Politique de temps à autre. Nous vous recommandons de consulter régulièrement cette page.</p>
+
+<h2>5. Contact</h2>
+<p>Développeur : Dmitrii Igorevich Lukonichev<br>
+Si vous avez des questions, contactez-nous : <a href="mailto:silder160590@gmail.com">silder160590@gmail.com</a></p>
+
+<p><a href="index.html">← Retour à la sélection de la langue</a></p>
 </body>
 </html>

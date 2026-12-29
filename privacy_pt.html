@@ -1,42 +1,62 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Política de privacidade - Light timer alarm</title>
-<style>
-body { font: 16px/1.7 system-ui, sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; color: #333; }
-h1, a { color: #0055cc; }
-select { font: inherit; padding: 10px 16px; border: 2px solid #007aff; border-radius: 10px; }
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de privacidade — Temporizador luminoso e alarme</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; line-height: 1.7; color: #333; }
+        h1 { color: #007AFF; }
+        h2 { color: #333; margin-top: 24px; }
+        a { color: #007AFF; }
+        .lang-switcher { margin: 20px 0; }
+        select.lang-select { padding: 12px 20px; border-radius: 10px; border: 2px solid #007AFF; background: white; font-size: 16px; color: #333; cursor: pointer; }
+        select.lang-select:focus { outline: none; border-color: #0055cc; box-shadow: 0 0 0 3px rgba(0,122,255,0.2); }
+        .version { color: #888; font-size: 14px; }
+    </style>
 </head>
 <body>
 <div class="lang-switcher">
-<select aria-label="Idioma" onchange="location.href=this.value">
-    <option value="privacy_ru.html">Русский</option>
-    <option value="privacy_en.html">English</option>
-    <option value="privacy_zh.html">中文</option>
-    <option value="privacy_es.html">Español</option>
-    <option value="privacy_de.html">Deutsch</option>
-    <option value="privacy_fr.html">Français</option>
-    <option value="privacy_hi.html">हिन्दी</option>
-    <option value="privacy_pt.html" selected>Português (Brasil)</option>
-</select>
+    <select class="lang-select" onchange="if(this.value) location.href=this.value">
+        <option value="">🌐 Выберите язык / Select language</option>
+        <option value="privacy_ru.html">🇷🇺 Русский</option>
+        <option value="privacy_en.html">🇬🇧 English</option>
+        <option value="privacy_zh.html">🇨🇳 中文</option>
+        <option value="privacy_es.html">🇪🇸 Español</option>
+        <option value="privacy_de.html">🇩🇪 Deutsch</option>
+        <option value="privacy_fr.html">🇫🇷 Français</option>
+        <option value="privacy_hi.html">🇮🇳 हिन्दी</option>
+        <option value="privacy_pt.html" selected>🇧🇷 Português (Brasil)</option>
+    </select>
 </div>
-<main>
-<h1>Política de privacidade - Light timer alarm</h1>
-<h2>Dados no dispositivo</h2>
-<p>O Light timer alarm armazena seus temporizadores, alarmes e configurações no dispositivo e não envia esses dados ao desenvolvedor.</p>
-<h2>Aceitação da política e publicidade</h2>
-<p>Na primeira vez que você abre o aplicativo, ele solicita que você aceite esta política. O aceite fica registrado no dispositivo. Se você recusar, o aplicativo será fechado.</p>
-<p>O aplicativo só inicializa o Yandex Mobile Ads após o aceite. Aceitar esta política não significa dar consentimento para anúncios personalizados.</p>
-<p>A Yandex pode processar informações do dispositivo, o identificador de publicidade e dados de interação com anúncios para exibi-los e avaliar seu desempenho. Consulte a <a href="https://yandex.com/legal/confidential/">Política de Privacidade da Yandex</a>.</p>
-<h2>Limpeza de dados</h2>
-<p>Limpar os dados do aplicativo nas configurações do Android apaga os temporizadores, os alarmes, as configurações e o registro do aceite. Ao abrir o aplicativo novamente, você terá que decidir se aceita a política. Isso não exclui dados já enviados à Yandex.</p>
-<h2>Contato</h2>
-<p>Desenvolvedor: LUKONICHEV DMITRII IGOREVICH<br>
-<a href="mailto:silder160590@gmail.com">silder160590@gmail.com</a></p>
-</main>
-<p><a href="index.html">Voltar à seleção de idioma</a></p>
+
+<h1>Política de privacidade</h1>
+<p class="version">Versão: 1.0.0 | Última atualização: 14 de setembro de 2026</p>
+<p><strong>Desenvolvedor:</strong> Dmitrii Igorevich Lukonichev</p>
+
+<p>Esta Política de privacidade descreve como o aplicativo “Temporizador luminoso e alarme” (doravante denominado “Aplicativo”), desenvolvido por Dmitrii Igorevich Lukonichev (doravante denominado “Desenvolvedor”), trata informações sobre os usuários.</p>
+
+<h2>1. Coleta e uso de informações</h2>
+<p>O Aplicativo, por si só, não transmite ao Desenvolvedor os temporizadores, alarmes ou configurações criados pelo usuário. Os temporizadores, alarmes e configurações são armazenados localmente no dispositivo.</p>
+
+<h2>2. Publicidade</h2>
+<p>Para manter a versão gratuita, o Aplicativo pode utilizar o SDK de publicidade Yandex Mobile Ads. O Aplicativo inicializa o SDK somente após a aceitação desta Política. A publicidade personalizada e o rastreamento de localização pelo SDK estão desativados.</p>
+<p>O SDK de publicidade pode tratar informações técnicas sobre o dispositivo e dados necessários para exibir anúncios e medir sua eficácia. Dependendo das configurações do dispositivo, podem ser tratadas informações relacionadas ao identificador de publicidade, às características do dispositivo, às interações com anúncios e a outros parâmetros técnicos.</p>
+<p>Os dados são tratados pelo fornecedor do serviço de publicidade de acordo com sua política de privacidade.</p>
+<p>Política de privacidade da Yandex: <a href="https://yandex.com/legal/confidential/">yandex.com/legal/confidential/</a></p>
+<p>O Yandex Mobile Ads oferece suporte aos requisitos do GDPR; para usuários do Espaço Econômico Europeu e da Suíça, o tratamento dos dados correspondentes pelo SDK deve levar em conta o consentimento obtido do usuário.</p>
+
+<h2>3. Direitos do usuário</h2>
+<p>Você pode desinstalar o Aplicativo a qualquer momento pelo procedimento padrão do seu sistema operacional. A desinstalação remove do dispositivo os dados locais do Aplicativo, incluindo seus temporizadores, alarmes e configurações. Os dados que possam ter sido transmitidos pelos SDKs de publicidade são tratados de acordo com as políticas de privacidade dos respectivos fornecedores e não podem ser excluídos pela desinstalação do Aplicativo.</p>
+<p>Você também pode limpar os dados do Aplicativo a qualquer momento nas configurações do seu dispositivo. Separadamente, você pode limitar o acesso ao identificador de publicidade quando seu dispositivo e sistema operacional permitirem.</p>
+
+<h2>4. Alterações na política</h2>
+<p>Podemos atualizar esta Política de tempos em tempos. Recomendamos consultar esta página periodicamente.</p>
+
+<h2>5. Contato</h2>
+<p>Desenvolvedor: Dmitrii Igorevich Lukonichev<br>
+Se você tiver dúvidas, entre em contato conosco: <a href="mailto:silder160590@gmail.com">silder160590@gmail.com</a></p>
+
+<p><a href="index.html">← Voltar à seleção de idioma</a></p>
 </body>
 </html>

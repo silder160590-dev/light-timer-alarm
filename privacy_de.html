@@ -1,42 +1,62 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Datenschutzerklärung - Light timer alarm</title>
-<style>
-body { font: 16px/1.7 system-ui, sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; color: #333; }
-h1, a { color: #0055cc; }
-select { font: inherit; padding: 10px 16px; border: 2px solid #007aff; border-radius: 10px; }
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datenschutzerklärung — Lichttimer und Wecker</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; line-height: 1.7; color: #333; }
+        h1 { color: #007AFF; }
+        h2 { color: #333; margin-top: 24px; }
+        a { color: #007AFF; }
+        .lang-switcher { margin: 20px 0; }
+        select.lang-select { padding: 12px 20px; border-radius: 10px; border: 2px solid #007AFF; background: white; font-size: 16px; color: #333; cursor: pointer; }
+        select.lang-select:focus { outline: none; border-color: #0055cc; box-shadow: 0 0 0 3px rgba(0,122,255,0.2); }
+        .version { color: #888; font-size: 14px; }
+    </style>
 </head>
 <body>
 <div class="lang-switcher">
-<select aria-label="Sprache" onchange="location.href=this.value">
-    <option value="privacy_ru.html">Русский</option>
-    <option value="privacy_en.html">English</option>
-    <option value="privacy_zh.html">中文</option>
-    <option value="privacy_es.html">Español</option>
-    <option value="privacy_de.html" selected>Deutsch</option>
-    <option value="privacy_fr.html">Français</option>
-    <option value="privacy_hi.html">हिन्दी</option>
-    <option value="privacy_pt.html">Português (Brasil)</option>
-</select>
+    <select class="lang-select" onchange="if(this.value) location.href=this.value">
+        <option value="">🌐 Выберите язык / Select language</option>
+        <option value="privacy_ru.html">🇷🇺 Русский</option>
+        <option value="privacy_en.html">🇬🇧 English</option>
+        <option value="privacy_zh.html">🇨🇳 中文</option>
+        <option value="privacy_es.html">🇪🇸 Español</option>
+        <option value="privacy_de.html" selected>🇩🇪 Deutsch</option>
+        <option value="privacy_fr.html">🇫🇷 Français</option>
+        <option value="privacy_hi.html">🇮🇳 हिन्दी</option>
+        <option value="privacy_pt.html">🇧🇷 Português (Brasil)</option>
+    </select>
 </div>
-<main>
-<h1>Datenschutzerklärung - Light timer alarm</h1>
-<h2>Daten auf Ihrem Gerät</h2>
-<p>Die App Light timer alarm speichert Ihre Timer, Wecker und Einstellungen auf Ihrem Gerät und übermittelt diese Daten nicht an den Entwickler.</p>
-<h2>Zustimmung und Werbung</h2>
-<p>Beim ersten Start bittet die App Sie, dieser Datenschutzerklärung zuzustimmen. Sie speichert Ihre Zustimmung auf dem Gerät. Wenn Sie ablehnen, schließt sich die App.</p>
-<p>Die App initialisiert Yandex Mobile Ads erst nach Ihrer Zustimmung. Damit erteilen Sie keine Einwilligung in personalisierte Werbung.</p>
-<p>Um Werbung anzuzeigen und ihre Wirksamkeit zu messen, kann Yandex Geräteinformationen, die Werbe-ID und Angaben zu Interaktionen mit Anzeigen verarbeiten. Näheres finden Sie in der <a href="https://yandex.com/legal/confidential/">Datenschutzerklärung von Yandex</a>.</p>
-<h2>Daten löschen</h2>
-<p>Wenn Sie die App-Daten in den Android-Einstellungen löschen, werden Ihre Timer, Wecker und Einstellungen gelöscht und Ihre Zustimmung zurückgesetzt. Beim nächsten Start fragt die App erneut nach Ihrer Zustimmung. Bereits an Yandex übermittelte Daten werden dadurch nicht gelöscht.</p>
-<h2>Kontakt</h2>
-<p>Entwickler: LUKONICHEV DMITRII IGOREVICH<br>
-<a href="mailto:silder160590@gmail.com">silder160590@gmail.com</a></p>
-</main>
-<p><a href="index.html">Zurück zur Sprachauswahl</a></p>
+
+<h1>Datenschutzerklärung</h1>
+<p class="version">Version: 1.0.0 | Zuletzt aktualisiert: 14. September 2026</p>
+<p><strong>Entwickler:</strong> Dmitrii Igorevich Lukonichev</p>
+
+<p>Diese Datenschutzerklärung beschreibt, wie die von Dmitrii Igorevich Lukonichev (nachfolgend „Entwickler“) entwickelte Anwendung „Lichttimer und Wecker“ (nachfolgend „Anwendung“) Informationen über Nutzer verarbeitet.</p>
+
+<h2>1. Erhebung und Verwendung von Informationen</h2>
+<p>Die Anwendung selbst übermittelt keine vom Nutzer erstellten Timer, Wecker oder Einstellungen an den Entwickler. Timer, Wecker und Einstellungen werden lokal auf dem Gerät gespeichert.</p>
+
+<h2>2. Werbung</h2>
+<p>Zur Unterstützung der kostenlosen Version kann die Anwendung das Werbe-SDK Yandex Mobile Ads verwenden. Die Anwendung initialisiert das SDK erst nach Annahme dieser Datenschutzerklärung. Personalisierte Werbung und die Standortverfolgung durch das SDK sind deaktiviert.</p>
+<p>Das Werbe-SDK kann technische Informationen über das Gerät sowie Daten verarbeiten, die zur Anzeige von Werbung und zur Messung ihrer Wirksamkeit erforderlich sind. Abhängig von den Geräteeinstellungen können Informationen im Zusammenhang mit der Werbe-ID, Geräteeigenschaften, Interaktionen mit Werbung und anderen technischen Parametern verarbeitet werden.</p>
+<p>Die Daten werden vom Anbieter des Werbedienstes gemäß dessen Datenschutzerklärung verarbeitet.</p>
+<p>Datenschutzerklärung von Yandex: <a href="https://yandex.com/legal/confidential/">yandex.com/legal/confidential/</a></p>
+<p>Yandex Mobile Ads unterstützt die Anforderungen der DSGVO (GDPR); bei Nutzern aus dem Europäischen Wirtschaftsraum und der Schweiz muss die Verarbeitung der entsprechenden Daten durch das SDK die eingeholte Einwilligung des Nutzers berücksichtigen.</p>
+
+<h2>3. Rechte des Nutzers</h2>
+<p>Sie können die Anwendung jederzeit auf dem üblichen Weg Ihres Betriebssystems deinstallieren. Bei der Deinstallation werden die lokalen Anwendungsdaten, einschließlich Ihrer Timer, Wecker und Einstellungen, vom Gerät entfernt. Daten, die möglicherweise von Werbe-SDKs übermittelt wurden, werden gemäß den Datenschutzerklärungen der jeweiligen Anbieter verarbeitet und können nicht durch die Deinstallation der Anwendung gelöscht werden.</p>
+<p>Sie können außerdem jederzeit die Daten der Anwendung über Ihre Geräteeinstellungen löschen. Unabhängig davon können Sie den Zugriff auf die Werbe-ID einschränken, soweit Ihr Gerät und Ihr Betriebssystem dies ermöglichen.</p>
+
+<h2>4. Änderungen der Datenschutzerklärung</h2>
+<p>Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren. Wir empfehlen, diese Seite regelmäßig zu überprüfen.</p>
+
+<h2>5. Kontakt</h2>
+<p>Entwickler: Dmitrii Igorevich Lukonichev<br>
+Wenn Sie Fragen haben, kontaktieren Sie uns: <a href="mailto:silder160590@gmail.com">silder160590@gmail.com</a></p>
+
+<p><a href="index.html">← Zurück zur Sprachauswahl</a></p>
 </body>
 </html>
